@@ -2,6 +2,6 @@
 
 Maintenance Manager | Ritex Overseas Pvt. Ltd.
 
-Responsive HTML/CSS profile with clickable contact links and downloadable vCard. The profile image is an initials placeholder until a photograph is supplied.
+Responsive HTML/CSS profile with clickable contact links and downloadable vCard. The supplied profile photograph is cropped and optimized for mobile display.
 
 Deploy the repository root on Vercel (Other framework; no build command; output directory `.`).
